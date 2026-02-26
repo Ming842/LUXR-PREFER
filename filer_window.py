@@ -179,7 +179,7 @@ class FilerWindow(QtWidgets.QMainWindow):
             self.move_files_button.set_button_state(True)
             self.move_files_button.setToolTip("")
         else:
-            self.move_files_button.set_button_state(False)
+            self.move_files_button.set_button_state(True)
             self.move_files_button.setToolTip("Voltooi alle stappen om bestanden te verplaatsen.")
 
     def send_pat_id(self):
