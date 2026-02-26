@@ -1,0 +1,142 @@
+{
+    "Analytics": {
+        "type": "folder",
+        "children": {
+            "PatientAnalyticsData.csv": {
+                "type": "csv",
+                "description": "Represents the activity of the patient on the app"
+            }
+        }
+    },
+    "Audio": {
+        "type": "folder",
+        "children": {
+            "Breath.wav": {
+                "type": "wav",
+                "description": "Voiceover for breathing exercise"
+            },
+            "Mind.wav": {
+                "type": "wav",
+                "description": "Voiceover for mindfulness/meditate"
+            },
+            "Playlist": {
+                "type": "folder",
+                "children": {
+                    "PlaylistLength.txt": {
+                        "type": "playlist_length",
+                        "description": "Contains number representing the count of the wavs added"
+                    },
+                    "Track_Example.wav": {
+                        "type": "wav",
+                        "description": "Playlist tracks as WAV files only"
+                    }
+                }
+            }
+        }
+    },
+    "Configuration": {
+        "type": "folder",
+        "children": {
+            "VideoDelay.txt": {
+                "type": "video_delay",
+                "description": "Contains delay time for video playback in milliseconds"
+            }
+        }
+    },
+    "Patient": {
+        "type": "folder",
+        "children": {
+            "PatientID.txt": {
+                "type": "pat_id",
+                "description": "Represents the patient ID"
+            },
+            "PatientData.csv": {
+                "type": "csv",
+                "description": "Represents the Heartrate Data"
+            }
+        }
+    },
+    "Videos": {
+        "type": "folder",
+        "children": {
+            "AppConfig.txt": {
+                "type": "video_count",
+                "description": "Contains videos count"
+            },
+            "Video 0": {
+                "type": "folder",
+                "description": "Folder for main menu video",
+                "children": {
+                    "Video.mp4": {
+                        "type": "mp4",
+                        "description": "Main menu video"
+                    }
+                }
+            },
+            "Video X": {
+                "type": "folder",
+                "description": "Template folder for each video (where X is video number)",
+                "children": {
+                    "Video.mp4": {
+                        "type": "mp4",
+                        "description": "The video file"
+                    },
+                    "Name.txt": {
+                        "type": "txt",
+                        "description": "Video's name"
+                    },
+                    "Des.txt": {
+                        "type": "txt",
+                        "description": "Video's Description"
+                    },
+                    "Tag.txt": {
+                        "type": "txt",
+                        "description": "Video's Tag",
+                        "options": [
+                            "Omgeving",
+                            "Avonturen",
+                            "Anders",
+                            "Shows",
+                            "Ademhalingsoefening",
+                            "Mindfulness mediatie"
+                        ]
+                    },
+                    "VideoType.txt": {
+                        "type": "txt",
+                        "description": "Video's Type",
+                        "options": [
+                            "m-180",
+                            "m-360",
+                            "s-180",
+                            "s-360"
+                        ]
+                    },
+                    "180Hemisphere.JPG": {
+                        "type": "jpg",
+                        "description": "Image for video's 180Hemisphere"
+                    },
+                    "Flag.png": {
+                        "type": "png",
+                        "description": "Image for video's Flag"
+                    },
+                    "Image.png": {
+                        "type": "png",
+                        "description": "Image for video's Thumbnail"
+                    },
+                    "VideoAudio.wav": {
+                        "type": "wav",
+                        "description": "Video's recorded audio"
+                    },
+                    "VideoAudioAndMusic.wav": {
+                        "type": "wav",
+                        "description": "Video's recorded audio + music as one WAV file"
+                    },
+                    "Audio.wav": {
+                        "type": "wav",
+                        "description": "Combined audio render (Specific for Avonturen/Shows tags)"
+                    }
+                }
+            }
+        }
+    }
+}

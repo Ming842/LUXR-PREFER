@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="resources">
+    <file>icons/folder.svg</file>
+    <file>images/image.png</file>
+    <file>images/image1.png</file>
+    <file>images/image2.png</file>
+    <file>images/image3.png</file>
+  </qresource>
+</RCC>

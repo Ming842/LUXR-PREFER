@@ -1,0 +1,27 @@
+{
+    "identifier":{
+        "meta_quest_id": 0
+    },
+    "questions": [
+        {
+            "id": 0,
+            "type": "image",
+            "path": "resources\\images\\image.png"
+        },
+        {
+            "id": 1,
+            "type": "image",
+            "path": "resources\\images\\image1.png"
+        },
+        {
+            "id": 2,
+            "type": "image",
+            "path": "resources\\images\\image2.png"
+        },
+        {
+            "id": 3,
+            "type": "image",
+            "path": "resources\\images\\image3.png"
+        }
+    ]
+}
